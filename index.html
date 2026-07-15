@@ -1032,20 +1032,22 @@ async function init() {
     }
   } catch (e) {
     collections = STATIC_COLLECTIONS;
+    isStaticMode = true;
   }
-    
-    // Update stats
-    let total = 0;
-    collections.forEach(c => { total += c.tracks.length; });
-    document.getElementById('statTracks').textContent = total;
-    
-    renderCollections();
-    renderTimeline();
-  } catch (e) {
-    console.error('Failed to load collections:', e);
-    document.getElementById('collectionsGrid').innerHTML = 
-      '<div class="empty-state">无法加载作品集数据。确保服务器正在运行。</div>';
-  }
+
+  // Update stats
+  let total = 0;
+  collections.forEach(c => { total += c.tracks.length; });
+  document.getElementById('statTracks').textContent = total;
+  document.getElementById('statCollections').textContent = collections.length;
+
+  renderCollections();
+  renderTimeline();
+
+  setTimeout(() => {
+    document.getElementById('loading').classList.add('hidden');
+  }, 600);
+}
   
   setTimeout(() => {
     document.getElementById('loading').classList.add('hidden');
