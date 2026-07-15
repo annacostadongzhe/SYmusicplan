@@ -922,80 +922,6 @@ footer {
 </div>
 
 <script>
-// ===== Embedded Static Data (for GitHub Pages) =====
-const STATIC_COLLECTIONS = [
-  {
-    "id": "album1966",
-    "title": "孙彦日记1966音乐专辑",
-    "description": "基于1966年日记创作的音乐作品",
-    "icon": "🎵",
-    "tracks": [
-      {"name": "_一天的收获","filename": "_一天的收获.mp3","ext": ".mp3","size": 5580909},
-      {"name": "«Яблони»","filename": "«Яблони».mp3","ext": ".mp3","size": 3611565},
-      {"name": "《柜台生活》","filename": "《柜台生活》.mp3","ext": ".mp3","size": 4391157},
-      {"name": "《露天卖货》","filename": "《露天卖货》.mp3","ext": ".mp3","size": 3589389},
-      {"name": "《蚀》","filename": "《蚀》.mp3","ext": ".mp3","size": 5265981},
-      {"name": "《笑谈中美战争》","filename": "《笑谈中美战争》.mp3","ext": ".mp3","size": 3764685},
-      {"name": "1966年2月8日","filename": "1966年2月8日.mp3","ext": ".mp3","size": 1834461},
-      {"name": "辞海","filename": "辞海.mp3","ext": ".mp3","size": 2736631},
-      {"name": "鲁迅先生","filename": "鲁迅先生.mp3","ext": ".mp3","size": 3519981},
-      {"name": "孙彦书单","filename": "孙彦书单.mp3","ext": ".mp3","size": 4855989},
-      {"name": "我爱我的祖国","filename": "我爱我的祖国.mp3","ext": ".mp3","size": 3962013},
-      {"name": "我爱我的祖国","filename": "我爱我的祖国.wav","ext": ".wav","size": 31872040},
-      {"name": "我爱我的祖国人声版","filename": "我爱我的祖国人声版.mp3","ext": ".mp3","size": 5141781},
-      {"name": "转变","filename": "转变.mp3","ext": ".mp3","size": 2448453}
-    ]
-  },
-  {
-    "id": "podcast",
-    "title": "孙彦日记播客",
-    "description": "播客节目，多语种诵读与讨论",
-    "icon": "🎙️",
-    "tracks": [
-      {"name": "《孙彦日记》参与抗战纪念","filename": "《孙彦日记》参与抗战纪念.wav","ext": ".wav","size": 25704522},
-      {"name": "《孙彦日记》电影项目融资","filename": "《孙彦日记》电影项目融资.wav","ext": ".wav","size": 25503886},
-      {"name": "《孙艳日记与+SAISFF+节后合作》","filename": "《孙艳日记与+SAISFF+节后合作》.wav","ext": ".wav","size": 19126802},
-      {"name": "1967年1月7日日语上海话湖南话混","filename": "1967年1月7日日语上海话湖南话混.mp3","ext": ".mp3","size": 6406459},
-      {"name": "7+de+enero+de+1967","filename": "7+de+enero+de+1967.mp3","ext": ".mp3","size": 8172379},
-      {"name": "7+janvier+1967","filename": "7+janvier+1967.mp3","ext": ".mp3","size": 6862939},
-      {"name": "孙彦日记与抗战纪念","filename": "孙彦日记与抗战纪念.wav","ext": ".wav","size": 23278462},
-      {"name": "孙彦日记中的抗战记忆","filename": "孙彦日记中的抗战记忆.wav","ext": ".wav","size": 11838860},
-      {"name": "January+7th,+1967","filename": "January+7th,+1967.mp3","ext": ".mp3","size": 6577819}
-    ]
-  },
-  {
-    "id": "instrumental",
-    "title": "孙彦日记纯音乐",
-    "description": "纯音乐与器乐作品",
-    "icon": "🎹",
-    "tracks": [
-      {"name": "巴赫的旋律","filename": "巴赫的旋律.mp3","ext": ".mp3","size": 4256331},
-      {"name": "思乡曲","filename": "思乡曲.mp3","ext": ".mp3","size": 3952893},
-      {"name": "雪之诗","filename": "雪之诗.mp3","ext": ".mp3","size": 5468831}
-    ]
-  },
-  {
-    "id": "jazz1966",
-    "title": "1966英文爵士歌曲",
-    "description": "英文爵士风格演绎1966日记",
-    "icon": "🎷",
-    "tracks": [
-      {"name": "Academic Slammer","filename": "Academic Slammer.mp3","ext": ".mp3","size": 5504925},
-      {"name": "Behind the Counter","filename": "Behind the Counter.mp3","ext": ".mp3","size": 5570157},
-      {"name": "Disappearance ","filename": "Disappearance .mp3","ext": ".mp3","size": 5472093},
-      {"name": "February 2","filename": "February 2.mp3","ext": ".mp3","size": 4001589},
-      {"name": "February 3","filename": "February 3.mp3","ext": ".mp3","size": 3402693},
-      {"name": "February 6","filename": "February 6.mp3","ext": ".mp3","size": 4306605},
-      {"name": "February 8","filename": "February 8.mp3","ext": ".mp3","size": 2953245},
-      {"name": "January 1, 1966","filename": "January 1, 1966.mp3","ext": ".mp3","size": 4586925},
-      {"name": "Parable of the Apple Tree","filename": "Parable of the Apple Tree.mp3","ext": ".mp3","size": 5606661},
-      {"name": "The Open-Book Fandango","filename": "The Open-Book Fandango.mp3","ext": ".mp3","size": 4528269},
-      {"name": "War Talk ","filename": "War Talk .mp3","ext": ".mp3","size": 5518557}
-    ]
-  }
-];
-
-
 // ===== Data =====
 const TIMELINE_DATA = [
   { date: '1966年1月1日', title: '新年伊始', en: 'January 1, 1966' },
@@ -1018,35 +944,30 @@ let currentTrackIndex = -1;
 let isPlaying = false;
 let audio = new Audio();
 let currentTrackList = [];
-let isStaticMode = false;
 
 // ===== Init =====
 async function init() {
-  // Try API first, fall back to static data
   try {
     const res = await fetch('/api/collections');
-    if (res.ok) {
-      collections = await res.json();
-    } else {
-      throw new Error('API unavailable');
-    }
+    collections = await res.json();
+    
+    // Update stats
+    let total = 0;
+    collections.forEach(c => { total += c.tracks.length; });
+    document.getElementById('statTracks').textContent = total;
+    
+    renderCollections();
+    renderTimeline();
   } catch (e) {
-    collections = STATIC_COLLECTIONS;
-    isStaticMode = true;
+    console.error('Failed to load collections:', e);
+    document.getElementById('collectionsGrid').innerHTML = 
+      '<div class="empty-state">无法加载作品集数据。确保服务器正在运行。</div>';
   }
-
-  // Update stats
-  let total = 0;
-  collections.forEach(c => { total += c.tracks.length; });
-  document.getElementById('statTracks').textContent = total;
-  document.getElementById('statCollections').textContent = collections.length;
-
-  renderCollections();
-  renderTimeline();
-
+  
   setTimeout(() => {
     document.getElementById('loading').classList.add('hidden');
   }, 600);
+}
 
 // ===== Timeline =====
 function renderTimeline() {
@@ -1127,21 +1048,9 @@ function closeBrowser() {
 function playTrack(collectionId, index) {
   const collection = collections.find(c => c.id === collectionId);
   if (!collection || !collection.tracks[index]) return;
-
+  
   const track = collection.tracks[index];
-
-  // Show track info even in static mode
-  document.getElementById('playerBar').classList.add('active');
-  document.getElementById('playerTrackName').textContent = track.name;
-  const coll = collections.find(c => c.id === collectionId);
-  document.getElementById('playerCollectionName').textContent = coll ? coll.title : '';
-
-  // In static mode (GitHub Pages / no server), show notice
-  if (isStaticMode) {
-    document.getElementById('playerCollectionName').textContent = (coll ? coll.title + ' · ' : '') + '启动本地服务器以播放';
-    return;
-  }
-
+  
   // Update state
   currentCollectionId = collectionId;
   currentTrackIndex = index;
